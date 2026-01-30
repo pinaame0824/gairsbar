@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA LOUNGE | ガールズバー - 最高の一晩をあなたに</title>
+    <meta name="description" content="LUNA LOUNGEは、洗練された空間と素敵なキャストたちが織りなす、極上の隠れ家ガールズバーです。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <header id="header">
+        <nav>
+            <div class="logo">LUNA LOUNGE</div>
+            <ul class="nav-links">
+                <li><a href="#hero">HOME</a></li>
+                <li><a href="#concept">CONCEPT</a></li>
+                <li><a href="#cast">CAST</a></li>
+                <li><a href="#schedule">SCHEDULE</a></li>
+                <li><a href="#system">SYSTEM</a></li>
+                <li><a href="#menu">MENU</a></li>
+                <li><a href="#blog">BLOG</a></li>
+                <li><a href="#access">ACCESS</a></li>
+            </ul>
+            <div class="header-cta">
+                <a href="https://line.me/R/ti/p/@example" class="btn btn-primary" target="_blank"
+                    rel="noopener noreferrer">LINE予約</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2 class="hero-subtitle">Premium Experience</h2>
+                <h1 class="hero-title">煌めく夜、<br>特別な場所。</h1>
+                <p class="hero-description">日常を忘れさせる幻想的な空間で、最高の一晩を。</p>
+                <div class="hero-btns">
+                    <a href="#cast" class="btn btn-large btn-glow">女の子をチェック</a>
+                    <a href="#system" class="btn btn-large btn-outline">システムを見る</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="concept">
+            <div class="container">
+                <div class="concept-grid">
+                    <div class="concept-text">
+                        <span class="section-tag">CONCEPT</span>
+                        <h2 class="section-title">五感を満たす、<br>洗練された社交場。</h2>
+                        <p>「LUNA
+                            LOUNGE」は、月明かりのように優しく、時に刺激的なひとときを提供します。選び抜かれたキャストとの会話、こだわりのドリンク、そして五感を刺激するインテリア。ただのガールズバーではない、ワンランク上の「ラウンジ」スタイルをお愉しみください。
+                        </p>
+                    </div>
+                    <div class="concept-image-container">
+                        <div class="image-stack">
+                            <img src="hero_bg.png" alt="Interior" class="img-1">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cast">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">CAST</span>
+                    <h2 class="section-title">今夜、あなたを<br>お待ちしております。</h2>
+                </div>
+                <div class="cast-grid">
+                    <!-- Cast Item 1 -->
+                    <div class="cast-card">
+                        <div class="cast-image">
+                            <img src="cast_girl_1.png" alt="Aya">
+                            <div class="cast-info-overlay">
+                                <span class="cast-status">出勤中</span>
+                            </div>
+                        </div>
+                        <div class="cast-details">
+                            <h3>AYA<span>あや</span></h3>
+                            <p>「楽しくお話ししましょう！」</p>
+                        </div>
+                    </div>
+                    <!-- Cast Item 2 (Placeholder) -->
+                    <div class="cast-card">
+                        <div class="cast-image">
+                            <img src="cast_girl_1.png" alt="Mio" style="filter: hue-rotate(45deg);">
+                            <div class="cast-info-overlay">
+                                <span class="cast-status">19:00〜</span>
+                            </div>
+                        </div>
+                        <div class="cast-details">
+                            <h3>MIO<span>みお</span></h3>
+                            <p>「テキーラはお任せください（笑）」</p>
+                        </div>
+                    </div>
+                    <!-- Cast Item 3 (Placeholder) -->
+                    <div class="cast-card">
+                        <div class="cast-image">
+                            <img src="cast_girl_1.png" alt="Rina" style="filter: hue-rotate(-45deg);">
+                            <div class="cast-info-overlay">
+                                <span class="cast-status">出勤中</span>
+                            </div>
+                        </div>
+                        <div class="cast-details">
+                            <h3>RINA<span>りな</span></h3>
+                            <p>「落ち着いた空気感が好きです。」</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="schedule">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">SCHEDULE</span>
+                    <h2 class="section-title">今週の出勤情報</h2>
+                </div>
+                <div class="schedule-container">
+                    <div class="schedule-controls">
+                        <button class="btn btn-outline active" data-tab="day1">1/30 (金)</button>
+                        <button class="btn btn-outline" data-tab="day2">1/31 (土)</button>
+                        <button class="btn btn-outline" data-tab="day3">2/1 (日)</button>
+                    </div>
+
+                    <!-- Day 1 List -->
+                    <div class="schedule-list active" id="day1">
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Aya"></div>
+                            <div class="cast-name">AYA</div>
+                            <div class="cast-time">19:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Mio"
+                                    style="filter: hue-rotate(45deg);"></div>
+                            <div class="cast-name">MIO</div>
+                            <div class="cast-time">19:00 - 23:30</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Rina"
+                                    style="filter: hue-rotate(-45deg);"></div>
+                            <div class="cast-name">RINA</div>
+                            <div class="cast-time">20:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Yui"
+                                    style="filter: hue-rotate(90deg);"></div>
+                            <div class="cast-name">YUI</div>
+                            <div class="cast-time">21:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Saki"
+                                    style="filter: hue-rotate(180deg);"></div>
+                            <div class="cast-name">SAKI</div>
+                            <div class="cast-time">19:00 - 24:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Nana"
+                                    style="filter: hue-rotate(-90deg);"></div>
+                            <div class="cast-name">NANA</div>
+                            <div class="cast-time">20:30 - LAST</div>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 List -->
+                    <div class="schedule-list" id="day2">
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Mio"
+                                    style="filter: hue-rotate(45deg);"></div>
+                            <div class="cast-name">MIO</div>
+                            <div class="cast-time">19:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Rina"
+                                    style="filter: hue-rotate(-45deg);"></div>
+                            <div class="cast-name">RINA</div>
+                            <div class="cast-time">19:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Yui"
+                                    style="filter: hue-rotate(90deg);"></div>
+                            <div class="cast-name">YUI</div>
+                            <div class="cast-time">20:00 - 24:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Saki"
+                                    style="filter: hue-rotate(180deg);"></div>
+                            <div class="cast-name">SAKI</div>
+                            <div class="cast-time">21:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Eri" style="filter: sepia(0.5);">
+                            </div>
+                            <div class="cast-name">ERI</div>
+                            <div class="cast-time">19:00 - 23:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Kumi" style="filter: invert(0.1);">
+                            </div>
+                            <div class="cast-name">KUMI</div>
+                            <div class="cast-time">20:00 - LAST</div>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 List -->
+                    <div class="schedule-list" id="day3">
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Aya"></div>
+                            <div class="cast-name">AYA</div>
+                            <div class="cast-time">20:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Yui"
+                                    style="filter: hue-rotate(90deg);"></div>
+                            <div class="cast-name">YUI</div>
+                            <div class="cast-time">19:00 - 23:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Nana"
+                                    style="filter: hue-rotate(-90deg);"></div>
+                            <div class="cast-name">NANA</div>
+                            <div class="cast-time">19:00 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Eri" style="filter: sepia(0.5);">
+                            </div>
+                            <div class="cast-name">ERI</div>
+                            <div class="cast-time">20:30 - LAST</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Kumi" style="filter: invert(0.1);">
+                            </div>
+                            <div class="cast-name">KUMI</div>
+                            <div class="cast-time">19:00 - 24:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="cast-thumb"><img src="cast_girl_1.png" alt="Mio"
+                                    style="filter: hue-rotate(45deg);"></div>
+                            <div class="cast-name">MIO</div>
+                            <div class="cast-time">21:00 - LAST</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="system">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">SYSTEM</span>
+                    <h2 class="section-title">分かりやすく、<br>クリアな料金体系。</h2>
+                </div>
+                <div class="system-grid">
+                    <div class="system-card">
+                        <h3>Set Fee</h3>
+                        <div class="price">¥3,000<span>/ 40min</span></div>
+                        <ul>
+                            <li>ハウスボトル飲み放題</li>
+                            <li>焼酎・ウィスキー</li>
+                            <li>割り物各種込み</li>
+                        </ul>
+                    </div>
+                    <div class="system-card highlighting">
+                        <h3>Request Fee</h3>
+                        <div class="price">¥1,000</div>
+                        <ul>
+                            <li>キャスト指名</li>
+                            <li>ドリンクをおねだりされた際</li>
+                        </ul>
+                    </div>
+                    <div class="system-card">
+                        <h3>Drinks</h3>
+                        <div class="price">¥800<span>〜</span></div>
+                        <ul>
+                            <li>ショット・カクテル</li>
+                            <li>シャンパン各種 (ボトル)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="system-notes">
+                    <p>※サービス料 10% / 消費税 10% を別途頂戴いたします。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">MENU</span>
+                    <h2 class="section-title">こだわりのドリンク</h2>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-category">
+                        <h3>BEER & SOUR</h3>
+                        <ul>
+                            <li>
+                                <span class="menu-name">生ビール (アサヒスーパードライ)</span>
+                                <span class="menu-price">¥1,000</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">レモンサワー</span>
+                                <span class="menu-price">¥800</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">ウーロンハイ</span>
+                                <span class="menu-price">¥800</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-category">
+                        <h3>WHISKY & BRANDY</h3>
+                        <ul>
+                            <li>
+                                <span class="menu-name">山崎 12年</span>
+                                <span class="menu-price">¥2,500</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">響 JAPANESE HARMONY</span>
+                                <span class="menu-price">¥2,000</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">ヘネシー V.S.O.P</span>
+                                <span class="menu-price">¥1,800</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-category">
+                        <h3>CHAMPAGNE</h3>
+                        <ul>
+                            <li>
+                                <span class="menu-name">モエ・エ・シャンドン</span>
+                                <span class="menu-price">¥20,000</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">ヴーヴ・クリコ</span>
+                                <span class="menu-price">¥25,000</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">ドン・ペリニヨン</span>
+                                <span class="menu-price">¥60,000</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-category">
+                        <h3>FOOD</h3>
+                        <ul>
+                            <li>
+                                <span class="menu-name">ミックスナッツ</span>
+                                <span class="menu-price">¥800</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">チョコレート盛り合わせ</span>
+                                <span class="menu-price">¥1,000</span>
+                            </li>
+                            <li>
+                                <span class="menu-name">本日のパスタ</span>
+                                <span class="menu-price">¥1,500</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <div class="header-flex">
+                        <div>
+                            <span class="section-tag">BLOG</span>
+                            <h2 class="section-title">キャストブログ</h2>
+                        </div>
+                        <a href="#" class="btn btn-outline desktop-only">一覧を見る</a>
+                    </div>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="hero_bg.png" alt="Blog 1">
+                            <span class="blog-date">2026.01.30</span>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-author">AYA</span>
+                            <h3>新しいドレス買っちゃった♡</h3>
+                            <p>こんばんは！あやです✨ 今日は久しぶりにお買い物に行ってきました...</p>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="hero_bg.png" alt="Blog 2" style="filter: hue-rotate(90deg);">
+                            <span class="blog-date">2026.01.29</span>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-author">MIO</span>
+                            <h3>週末のイベントについて🎉</h3>
+                            <p>今週末は私のバースデーイベントです！みんな来てくれるかな？🥺...</p>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="hero_bg.png" alt="Blog 3" style="filter: hue-rotate(180deg);">
+                            <span class="blog-date">2026.01.28</span>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-author">RINA</span>
+                            <h3>おすすめのカクテル🍸</h3>
+                            <p>最近ハマっているカクテルを紹介します！それは...</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="center mobile-only" style="margin-top: 30px;">
+                    <a href="#" class="btn btn-outline">一覧を見る</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="access">
+            <div class="container">
+                <div class="access-grid">
+                    <div class="map-container">
+                        <!-- Mock Map -->
+                        <div class="mock-map">
+                            <span>Google Maps Placeholder</span>
+                        </div>
+                    </div>
+                    <div class="access-info">
+                        <span class="section-tag">ACCESS</span>
+                        <h2 class="section-title">LOCATION</h2>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <h4>ADDRESS</h4>
+                                    <p>東京都港区六本木 X-X-X<br>某ビル 2F</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="clock"></i>
+                                <div>
+                                    <h4>OPEN</h4>
+                                    <p>19:00 〜 LAST (年中無休)</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="phone"></i>
+                                <div>
+                                    <h4>TEL</h4>
+                                    <p>03-XXXX-XXXX</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary full-width">Google Mapsで開く</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">LUNA LOUNGE</div>
+                <div class="footer-sns">
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUNA LOUNGE All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
